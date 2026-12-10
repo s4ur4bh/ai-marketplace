@@ -10,7 +10,14 @@
     {
       "name": "coder",
       "source": "./plugins/coder",
-      "description": "Agents, skills, and hooks for writing, reviewing, refactoring, and testing code"
+      "description": "Agents, skills, and hooks for writing, reviewing, refactoring, and testing code",
+      "relevance": {
+        "topic": "Python",
+        "signals": {
+          "cli": ["python", "py", "pip", "uv"],
+          "filesRead": ["**/*.py"]
+        }
+      }
     }
   ]
 }
